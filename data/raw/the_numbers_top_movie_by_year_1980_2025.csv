@@ -1,0 +1,47 @@
+year,total_movies,avg_production_budget_usd,combined_worldwide_box_office_usd,top_movie,imdb_id,runtime_min,genres,num_votes
+1980,196,12817613,2785690902,Star Wars Ep. V: The Empire Strikes Back,tt0080684,124,"Adventure,Fantasy,Sci-Fi",1537387
+1981,213,11766273,2882915142,Raiders of the Lost Ark,tt0082971,115,Adventure,1128140
+1982,205,12158065,3630968531,E.T. the Extra-Terrestrial,tt0083866,115,"Adventure,Family,Sci-Fi",480963
+1983,228,13120786,3231174857,Star Wars Ep. VI: Return of the Jedi,tt0086190,131,"Action,Adventure,Fantasy",1232773
+1984,238,15742857,3905481036,Indiana Jones and the Temple of Doom,tt0087469,118,"Action,Adventure",577497
+1985,253,12900000,3775455658,Back to the Future,tt0088763,116,"Adventure,Comedy,Sci-Fi",1492468
+1986,278,14056895,3623353701,Top Gun,tt0092099,109,"Action,Drama",565900
+1987,292,14015714,4138988316,Fatal Attraction,tt0093010,119,"Drama,Thriller",114336
+1988,288,15000000,4796171671,Rain Man,tt0095953,133,Drama,594482
+1989,258,18261143,5977890758,Indiana Jones and the Last Crusade,tt0097576,127,Adventure,877208
+1990,266,27341875,6646096865,Ghost,tt0099653,126,"Drama,Fantasy,Romance",261712
+1991,267,21183122,6242389679,Terminator 2: Judgment Day,tt0103064,137,"Action,Adventure,Sci-Fi",1314581
+1992,253,25363889,6974253399,Aladdin,tt0103639,90,"Adventure,Animation,Comedy",508931
+1993,258,20919231,7988765390,Jurassic Park,tt0107290,127,"Adventure,Sci-Fi",1209938
+1994,275,29259086,8896207072,The Lion King,tt0110357,88,"Adventure,Animation,Drama",1289232
+1995,339,34665132,9912330866,Toy Story,tt0114709,81,"Adventure,Animation,Comedy",1210793
+1996,359,31575708,10135956461,Independence Day,tt0116629,145,"Action,Adventure,Sci-Fi",658471
+1997,389,40763480,12789841838,Titanic,tt0120338,194,"Drama,Romance",1423990
+1998,454,29874130,11651121680,Armageddon,tt0120591,151,"Action,Adventure,Sci-Fi",486919
+1999,510,29996497,13667727987,Star Wars Ep. I: The Phantom Menace,tt0120915,136,"Action,Adventure,Fantasy",945907
+2000,574,31158402,13353945074,Mission: Impossible 2,tt0120755,123,"Action,Adventure,Thriller",421402
+2001,521,32361374,15492498151,Harry Potter and the Sorcerer's Stone,tt0241527,152,"Adventure,Family,Fantasy",979970
+2002,531,30967725,16970233100,The Lord of the Rings: The Two Towers,tt0167261,179,"Adventure,Drama,Fantasy",2003282
+2003,629,32052441,18052076018,The Lord of the Rings: The Return of the King,tt0167260,201,"Adventure,Drama,Fantasy",2214598
+2004,677,35407291,19193641155,Shrek 2,tt0298148,93,"Adventure,Animation,Comedy",568821
+2005,663,33703367,18157454858,Star Wars Ep. III: Revenge of the Sith,tt0121766,140,"Action,Adventure,Fantasy",941249
+2006,888,28859198,20213796750,Pirates of the Caribbean: Dead Man's Chest,tt0383574,151,"Action,Adventure,Fantasy",843471
+2007,1058,32884509,23252295836,Pirates of the Caribbean: At World's End,tt0449088,169,"Action,Adventure,Fantasy",758685
+2008,1153,31468390,24580339317,The Dark Knight,tt0468569,152,"Action,Crime,Drama",3261027
+2009,1241,34468375,25789389045,Avatar,tt0499549,162,"Action,Adventure,Fantasy",1524751
+2010,1269,33427594,25403631536,Toy Story 3,tt0435761,103,"Adventure,Animation,Comedy",999334
+2011,1330,34378163,27922954175,Harry Potter and the Deathly Hallows: Part II,tt1201607,130,"Adventure,Family,Fantasy",1074055
+2012,1525,33232574,31250972667,The Avengers,tt0848228,143,"Action,Sci-Fi",1599251
+2013,1468,36617768,29962055728,Frozen,tt2294629,102,"Adventure,Animation,Comedy",726287
+2014,1600,29919771,30227795042,Transformers: Age of Extinction,tt2109248,165,"Action,Adventure,Comedy",356063
+2015,3039,26513773,36311324596,Star Wars Ep. VII: The Force Awakens,tt2488496,138,"Action,Adventure,Sci-Fi",1041139
+2016,3576,36272966,37124190723,Captain America: Civil War,tt3498820,147,"Action,Sci-Fi",962470
+2017,3798,42864353,38104971328,Star Wars Ep. VIII: The Last Jedi,tt2527336,152,"Action,Adventure,Fantasy",732300
+2018,4150,37506078,38438302261,Avengers: Infinity War,tt4154756,149,"Action,Adventure,Sci-Fi",1434166
+2019,4332,47202365,38571222560,Avengers: Endgame,tt4154796,186,"Action,Adventure,Sci-Fi",1520366
+2020,3685,39878064,8831125435,Demon Slayer: Kimetsu no Yaiba—The Movie: Mugen Train,tt11032374,117,"Action,Adventure,Animation",104861
+2021,3711,55464436,19376594391,Spider-Man: No Way Home,tt10872600,148,"Action,Adventure,Fantasy",1096853
+2022,4827,64915315,22959673254,Avatar: The Way of Water,tt1630029,192,"Action,Adventure,Fantasy",654688
+2023,5765,73195526,28543633565,Barbie,tt1517268,114,"Adventure,Comedy,Fantasy",713401
+2024,5197,69081822,25833202716,Inside Out 2,tt22022452,96,"Adventure,Animation,Comedy",265201
+2025,4551,61813315,19347633130,Ne Zha 2,tt34956443,144,"Action,Adventure,Animation",26800
