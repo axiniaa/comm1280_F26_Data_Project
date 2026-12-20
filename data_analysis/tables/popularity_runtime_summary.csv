@@ -1,0 +1,139 @@
+year,median_runtime,film_count,sample
+1980,90.0,3138,All eligible films
+1981,90.0,3191,All eligible films
+1982,90.0,3216,All eligible films
+1983,90.0,3287,All eligible films
+1984,90.0,3302,All eligible films
+1985,90.0,3338,All eligible films
+1986,90.0,3370,All eligible films
+1987,90.0,3472,All eligible films
+1988,90.0,3485,All eligible films
+1989,90.0,3574,All eligible films
+1990,90.0,3528,All eligible films
+1991,90.0,3317,All eligible films
+1992,91.0,3275,All eligible films
+1993,91.0,3037,All eligible films
+1994,91.0,3160,All eligible films
+1995,90.0,3379,All eligible films
+1996,90.0,3276,All eligible films
+1997,91.0,3603,All eligible films
+1998,90.0,3668,All eligible films
+1999,90.0,3835,All eligible films
+2000,90.0,4139,All eligible films
+2001,90.0,4473,All eligible films
+2002,90.0,4692,All eligible films
+2003,90.0,5140,All eligible films
+2004,90.0,5757,All eligible films
+2005,90.0,6511,All eligible films
+2006,90.0,7213,All eligible films
+2007,89.0,7708,All eligible films
+2008,89.0,8907,All eligible films
+2009,88.0,10021,All eligible films
+2010,86.0,10852,All eligible films
+2011,87.0,11541,All eligible films
+2012,87.0,12452,All eligible films
+2013,87.0,13184,All eligible films
+2014,87.0,13985,All eligible films
+2015,88.0,14387,All eligible films
+2016,88.0,14939,All eligible films
+2017,89.0,15359,All eligible films
+2018,89.0,15545,All eligible films
+2019,90.0,15582,All eligible films
+2020,87.0,13023,All eligible films
+2021,89.0,14566,All eligible films
+2022,90.0,15976,All eligible films
+2023,90.0,16473,All eligible films
+2024,90.0,16885,All eligible films
+2025,90.0,16277,All eligible films
+1980,100.0,290,"At least 1,000 votes"
+1981,98.5,320,"At least 1,000 votes"
+1982,98.0,299,"At least 1,000 votes"
+1983,98.0,301,"At least 1,000 votes"
+1984,99.0,321,"At least 1,000 votes"
+1985,97.0,319,"At least 1,000 votes"
+1986,98.0,343,"At least 1,000 votes"
+1987,96.0,380,"At least 1,000 votes"
+1988,97.0,421,"At least 1,000 votes"
+1989,100.0,396,"At least 1,000 votes"
+1990,99.0,367,"At least 1,000 votes"
+1991,100.0,381,"At least 1,000 votes"
+1992,102.0,364,"At least 1,000 votes"
+1993,100.0,414,"At least 1,000 votes"
+1994,102.0,395,"At least 1,000 votes"
+1995,101.0,435,"At least 1,000 votes"
+1996,101.0,438,"At least 1,000 votes"
+1997,102.0,493,"At least 1,000 votes"
+1998,101.0,517,"At least 1,000 votes"
+1999,102.0,549,"At least 1,000 votes"
+2000,102.0,585,"At least 1,000 votes"
+2001,101.0,640,"At least 1,000 votes"
+2002,101.0,702,"At least 1,000 votes"
+2003,102.0,701,"At least 1,000 votes"
+2004,100.0,832,"At least 1,000 votes"
+2005,101.0,875,"At least 1,000 votes"
+2006,100.0,1002,"At least 1,000 votes"
+2007,100.0,1012,"At least 1,000 votes"
+2008,100.0,1017,"At least 1,000 votes"
+2009,99.0,1121,"At least 1,000 votes"
+2010,100.0,1107,"At least 1,000 votes"
+2011,99.0,1173,"At least 1,000 votes"
+2012,98.0,1278,"At least 1,000 votes"
+2013,100.0,1368,"At least 1,000 votes"
+2014,100.0,1475,"At least 1,000 votes"
+2015,100.0,1479,"At least 1,000 votes"
+2016,100.0,1575,"At least 1,000 votes"
+2017,101.0,1656,"At least 1,000 votes"
+2018,102.0,1709,"At least 1,000 votes"
+2019,102.0,1746,"At least 1,000 votes"
+2020,100.0,1331,"At least 1,000 votes"
+2021,105.0,1484,"At least 1,000 votes"
+2022,106.0,1779,"At least 1,000 votes"
+2023,108.0,1724,"At least 1,000 votes"
+2024,110.0,1621,"At least 1,000 votes"
+2025,112.0,1403,"At least 1,000 votes"
+1980,106.0,77,"At least 10,000 votes"
+1981,108.0,73,"At least 10,000 votes"
+1982,102.0,71,"At least 10,000 votes"
+1983,101.0,69,"At least 10,000 votes"
+1984,103.5,84,"At least 10,000 votes"
+1985,101.5,100,"At least 10,000 votes"
+1986,101.0,107,"At least 10,000 votes"
+1987,102.0,112,"At least 10,000 votes"
+1988,101.0,131,"At least 10,000 votes"
+1989,104.0,109,"At least 10,000 votes"
+1990,104.0,122,"At least 10,000 votes"
+1991,104.0,116,"At least 10,000 votes"
+1992,105.0,131,"At least 10,000 votes"
+1993,107.0,143,"At least 10,000 votes"
+1994,105.0,159,"At least 10,000 votes"
+1995,105.0,159,"At least 10,000 votes"
+1996,107.0,171,"At least 10,000 votes"
+1997,106.0,174,"At least 10,000 votes"
+1998,106.0,177,"At least 10,000 votes"
+1999,105.0,196,"At least 10,000 votes"
+2000,107.0,205,"At least 10,000 votes"
+2001,103.0,221,"At least 10,000 votes"
+2002,102.0,238,"At least 10,000 votes"
+2003,105.0,227,"At least 10,000 votes"
+2004,104.0,274,"At least 10,000 votes"
+2005,105.0,277,"At least 10,000 votes"
+2006,104.0,325,"At least 10,000 votes"
+2007,102.0,338,"At least 10,000 votes"
+2008,103.0,332,"At least 10,000 votes"
+2009,103.0,335,"At least 10,000 votes"
+2010,105.0,325,"At least 10,000 votes"
+2011,103.0,354,"At least 10,000 votes"
+2012,103.0,343,"At least 10,000 votes"
+2013,104.0,384,"At least 10,000 votes"
+2014,104.0,403,"At least 10,000 votes"
+2015,105.0,374,"At least 10,000 votes"
+2016,107.0,398,"At least 10,000 votes"
+2017,107.0,392,"At least 10,000 votes"
+2018,107.0,430,"At least 10,000 votes"
+2019,109.0,397,"At least 10,000 votes"
+2020,104.0,316,"At least 10,000 votes"
+2021,110.0,349,"At least 10,000 votes"
+2022,114.0,389,"At least 10,000 votes"
+2023,112.0,387,"At least 10,000 votes"
+2024,112.0,330,"At least 10,000 votes"
+2025,113.0,330,"At least 10,000 votes"
