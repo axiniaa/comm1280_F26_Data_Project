@@ -68,3 +68,5 @@ To reproduce the analysis, download the repository, open the runtime
 analysis notebook in Jupyter, and run the cells in order with
 `pandas` and `matplotlib` installed. See the
 [analysis README](data_analysis/README.md) for detailed instructions.
+
+AI tools were used to assist with Python coding, including debugging, troubleshooting errors, and developing data-analysis and visualization code. This disclosure applies to coding assistance, not to the written sections of the project.
