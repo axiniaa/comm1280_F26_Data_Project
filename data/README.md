@@ -79,3 +79,5 @@ This table lists the year's top-grossing film worldwide, along with yearly marke
 | All IMDb titles | 13,084,178 |
 | Feature films only | 764,439 |
 | 1980–2025, runtime 40–300 minutes | 363,038 |
+
+AI tools were used to assist with coding in parts of the data cleaning and formatting, not the actual writing but the coding behind making the graphs and checking if the analysis tables were pulled correctly. They were also used to troubleshoot incorrect code or mistakes. GPT 6.2 Sol is the model used.
