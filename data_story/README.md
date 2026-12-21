@@ -41,3 +41,5 @@ from 2025 with at least 10,000 IMDb votes was 113 minutes.
 - [Runtime analysis notebook](../data_analysis/02_runtime_analysis.ipynb)
 - [Charts and summary tables](../data_analysis/README.md)
 - [Project home](../README.md)
+
+GPT 6.2 Sol was used to ensure the graphs were pulled correctly; all analysis and creative infographics were created by me.
