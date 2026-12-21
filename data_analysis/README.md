@@ -133,3 +133,7 @@ tables in `tables/`.
 - [Data story](../data_story/)
 - [Presentations](../presentations/)
 - [Project home](../README.md)
+
+## AI assistance with coding
+
+AI tools were used to assist with coding in parts of this analysis, not the actual writing but the coding behind making the graphs and checking if the analysis tables were pulled correctly. They were also used to troubleshoot incorrect code or mistakes. GPT 6.2 Sol is the model used.
