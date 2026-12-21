@@ -36,3 +36,5 @@ eligible films and 113 minutes for films with at least 10,000 IMDb votes.
 - [Analysis notebooks, charts, and tables](../data_analysis/README.md)
 - [Final data story and creative infographic](../data_story/README.md)
 - [Project home](../README.md)
+
+No AI was used in this section; the presentations were by me, and the graphs were created online to represent that data accurately.
