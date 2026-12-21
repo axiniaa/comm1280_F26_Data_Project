@@ -70,3 +70,5 @@ analysis notebook in Jupyter, and run the cells in order with
 [analysis README](data_analysis/README.md) for detailed instructions.
 
 AI tools were used to assist with Python coding, including debugging, troubleshooting errors, and developing data-analysis and visualization code. This disclosure applies to coding assistance, not to the written sections of the project.
+
+The model was GPT 6.2 Sol.
